@@ -1,0 +1,102 @@
+[
+  {
+    "customer_id": "C001",
+    "name": "Aarav",
+    "city": "Delhi"
+  },
+  {
+    "customer_id": "C002",
+    "name": "Diya",
+    "city": "Noida"
+  },
+  {
+    "customer_id": "C003",
+    "name": "Ishaan",
+    "city": "Gurugram"
+  },
+  {
+    "customer_id": "C004",
+    "name": "Meera",
+    "city": "Ghaziabad"
+  },
+  {
+    "customer_id": "C005",
+    "name": "Kabir",
+    "city": "Faridabad"
+  },
+  {
+    "customer_id": "C006",
+    "name": "Ananya",
+    "city": "Delhi"
+  },
+  {
+    "customer_id": "C007",
+    "name": "Rohan",
+    "city": "Noida"
+  },
+  {
+    "customer_id": "C008",
+    "name": "Nisha",
+    "city": "Gurugram"
+  },
+  {
+    "customer_id": "C009",
+    "name": "Arjun",
+    "city": "Ghaziabad"
+  },
+  {
+    "customer_id": "C010",
+    "name": "Kavya",
+    "city": "Faridabad"
+  },
+  {
+    "customer_id": "C011",
+    "name": "Vivek",
+    "city": "Delhi"
+  },
+  {
+    "customer_id": "C012",
+    "name": "Riya",
+    "city": "Noida"
+  },
+  {
+    "customer_id": "C013",
+    "name": "Neha",
+    "city": "Gurugram"
+  },
+  {
+    "customer_id": "C014",
+    "name": "Rahul",
+    "city": "Ghaziabad"
+  },
+  {
+    "customer_id": "C015",
+    "name": "Sanya",
+    "city": "Faridabad"
+  },
+  {
+    "customer_id": "C016",
+    "name": "Karan",
+    "city": "Delhi"
+  },
+  {
+    "customer_id": "C017",
+    "name": "Pooja",
+    "city": "Noida"
+  },
+  {
+    "customer_id": "C018",
+    "name": "Dev",
+    "city": "Gurugram"
+  },
+  {
+    "customer_id": "C019",
+    "name": "Tara",
+    "city": "Ghaziabad"
+  },
+  {
+    "customer_id": "C020",
+    "name": "Aditi",
+    "city": "Faridabad"
+  }
+]

@@ -1,0 +1,1167 @@
+[
+  {
+    "order_id": "O001",
+    "customer_id": "C020",
+    "order_date": {
+      "$date": "2026-11-17T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P004",
+        "quantity": 2,
+        "unit_price": 125
+      }
+    ]
+  },
+  {
+    "order_id": "O002",
+    "customer_id": "C015",
+    "order_date": {
+      "$date": "2026-11-08T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P012",
+        "quantity": 4,
+        "unit_price": 165
+      }
+    ]
+  },
+  {
+    "order_id": "O003",
+    "customer_id": "C014",
+    "order_date": {
+      "$date": "2026-11-23T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P013",
+        "quantity": 2,
+        "unit_price": 60
+      }
+    ]
+  },
+  {
+    "order_id": "O004",
+    "customer_id": "C003",
+    "order_date": {
+      "$date": "2026-11-04T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P004",
+        "quantity": 3,
+        "unit_price": 125
+      }
+    ]
+  },
+  {
+    "order_id": "O005",
+    "customer_id": "C015",
+    "order_date": {
+      "$date": "2026-11-24T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P014",
+        "quantity": 3,
+        "unit_price": 80
+      },
+      {
+        "product_id": "P006",
+        "quantity": 1,
+        "unit_price": 180
+      }
+    ]
+  },
+  {
+    "order_id": "O006",
+    "customer_id": "C007",
+    "order_date": {
+      "$date": "2026-11-19T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P002",
+        "quantity": 3,
+        "unit_price": 280
+      },
+      {
+        "product_id": "P009",
+        "quantity": 3,
+        "unit_price": 110
+      }
+    ]
+  },
+  {
+    "order_id": "O007",
+    "customer_id": "C010",
+    "order_date": {
+      "$date": "2026-11-25T00:00:00.000Z"
+    },
+    "status": "Cancelled",
+    "items": [
+      {
+        "product_id": "P011",
+        "quantity": 2,
+        "unit_price": 120
+      }
+    ]
+  },
+  {
+    "order_id": "O008",
+    "customer_id": "C009",
+    "order_date": {
+      "$date": "2026-11-13T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P014",
+        "quantity": 1,
+        "unit_price": 80
+      }
+    ]
+  },
+  {
+    "order_id": "O009",
+    "customer_id": "C009",
+    "order_date": {
+      "$date": "2026-11-22T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P003",
+        "quantity": 3,
+        "unit_price": 150
+      },
+      {
+        "product_id": "P006",
+        "quantity": 2,
+        "unit_price": 180
+      }
+    ]
+  },
+  {
+    "order_id": "O010",
+    "customer_id": "C013",
+    "order_date": {
+      "$date": "2026-11-15T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P011",
+        "quantity": 2,
+        "unit_price": 120
+      },
+      {
+        "product_id": "P002",
+        "quantity": 2,
+        "unit_price": 280
+      },
+      {
+        "product_id": "P010",
+        "quantity": 2,
+        "unit_price": 220
+      }
+    ]
+  },
+  {
+    "order_id": "O011",
+    "customer_id": "C002",
+    "order_date": {
+      "$date": "2026-11-27T00:00:00.000Z"
+    },
+    "status": "Pending",
+    "items": [
+      {
+        "product_id": "P012",
+        "quantity": 3,
+        "unit_price": 165
+      },
+      {
+        "product_id": "P009",
+        "quantity": 1,
+        "unit_price": 110
+      },
+      {
+        "product_id": "P004",
+        "quantity": 2,
+        "unit_price": 125
+      }
+    ]
+  },
+  {
+    "order_id": "O012",
+    "customer_id": "C016",
+    "order_date": {
+      "$date": "2026-11-07T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P005",
+        "quantity": 2,
+        "unit_price": 50
+      },
+      {
+        "product_id": "P002",
+        "quantity": 3,
+        "unit_price": 280
+      }
+    ]
+  },
+  {
+    "order_id": "O013",
+    "customer_id": "C019",
+    "order_date": {
+      "$date": "2026-11-24T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P008",
+        "quantity": 2,
+        "unit_price": 95
+      },
+      {
+        "product_id": "P003",
+        "quantity": 2,
+        "unit_price": 150
+      },
+      {
+        "product_id": "P005",
+        "quantity": 3,
+        "unit_price": 50
+      }
+    ]
+  },
+  {
+    "order_id": "O014",
+    "customer_id": "C002",
+    "order_date": {
+      "$date": "2026-11-25T00:00:00.000Z"
+    },
+    "status": "Pending",
+    "items": [
+      {
+        "product_id": "P007",
+        "quantity": 2,
+        "unit_price": 45
+      },
+      {
+        "product_id": "P006",
+        "quantity": 4,
+        "unit_price": 180
+      },
+      {
+        "product_id": "P004",
+        "quantity": 1,
+        "unit_price": 125
+      }
+    ]
+  },
+  {
+    "order_id": "O015",
+    "customer_id": "C014",
+    "order_date": {
+      "$date": "2026-11-26T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P011",
+        "quantity": 2,
+        "unit_price": 120
+      }
+    ]
+  },
+  {
+    "order_id": "O016",
+    "customer_id": "C001",
+    "order_date": {
+      "$date": "2026-11-18T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P007",
+        "quantity": 4,
+        "unit_price": 45
+      },
+      {
+        "product_id": "P010",
+        "quantity": 3,
+        "unit_price": 220
+      }
+    ]
+  },
+  {
+    "order_id": "O017",
+    "customer_id": "C011",
+    "order_date": {
+      "$date": "2026-11-25T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P011",
+        "quantity": 3,
+        "unit_price": 120
+      }
+    ]
+  },
+  {
+    "order_id": "O018",
+    "customer_id": "C006",
+    "order_date": {
+      "$date": "2026-11-17T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P003",
+        "quantity": 1,
+        "unit_price": 150
+      },
+      {
+        "product_id": "P008",
+        "quantity": 3,
+        "unit_price": 95
+      }
+    ]
+  },
+  {
+    "order_id": "O019",
+    "customer_id": "C017",
+    "order_date": {
+      "$date": "2026-11-27T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P014",
+        "quantity": 3,
+        "unit_price": 80
+      }
+    ]
+  },
+  {
+    "order_id": "O020",
+    "customer_id": "C017",
+    "order_date": {
+      "$date": "2026-11-18T00:00:00.000Z"
+    },
+    "status": "Cancelled",
+    "items": [
+      {
+        "product_id": "P006",
+        "quantity": 2,
+        "unit_price": 180
+      }
+    ]
+  },
+  {
+    "order_id": "O021",
+    "customer_id": "C002",
+    "order_date": {
+      "$date": "2026-11-08T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P006",
+        "quantity": 1,
+        "unit_price": 180
+      },
+      {
+        "product_id": "P008",
+        "quantity": 3,
+        "unit_price": 95
+      },
+      {
+        "product_id": "P001",
+        "quantity": 3,
+        "unit_price": 350
+      }
+    ]
+  },
+  {
+    "order_id": "O022",
+    "customer_id": "C016",
+    "order_date": {
+      "$date": "2026-11-05T00:00:00.000Z"
+    },
+    "status": "Cancelled",
+    "items": [
+      {
+        "product_id": "P002",
+        "quantity": 4,
+        "unit_price": 280
+      },
+      {
+        "product_id": "P015",
+        "quantity": 1,
+        "unit_price": 40
+      },
+      {
+        "product_id": "P012",
+        "quantity": 2,
+        "unit_price": 165
+      }
+    ]
+  },
+  {
+    "order_id": "O023",
+    "customer_id": "C018",
+    "order_date": {
+      "$date": "2026-11-07T00:00:00.000Z"
+    },
+    "status": "Pending",
+    "items": [
+      {
+        "product_id": "P005",
+        "quantity": 4,
+        "unit_price": 50
+      }
+    ]
+  },
+  {
+    "order_id": "O024",
+    "customer_id": "C017",
+    "order_date": {
+      "$date": "2026-11-29T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P004",
+        "quantity": 4,
+        "unit_price": 125
+      },
+      {
+        "product_id": "P012",
+        "quantity": 3,
+        "unit_price": 165
+      },
+      {
+        "product_id": "P005",
+        "quantity": 4,
+        "unit_price": 50
+      }
+    ]
+  },
+  {
+    "order_id": "O025",
+    "customer_id": "C001",
+    "order_date": {
+      "$date": "2026-11-11T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P004",
+        "quantity": 1,
+        "unit_price": 125
+      }
+    ]
+  },
+  {
+    "order_id": "O026",
+    "customer_id": "C003",
+    "order_date": {
+      "$date": "2026-11-01T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P010",
+        "quantity": 2,
+        "unit_price": 220
+      }
+    ]
+  },
+  {
+    "order_id": "O027",
+    "customer_id": "C002",
+    "order_date": {
+      "$date": "2026-11-29T00:00:00.000Z"
+    },
+    "status": "Pending",
+    "items": [
+      {
+        "product_id": "P004",
+        "quantity": 1,
+        "unit_price": 125
+      }
+    ]
+  },
+  {
+    "order_id": "O028",
+    "customer_id": "C016",
+    "order_date": {
+      "$date": "2026-11-09T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P009",
+        "quantity": 2,
+        "unit_price": 110
+      }
+    ]
+  },
+  {
+    "order_id": "O029",
+    "customer_id": "C016",
+    "order_date": {
+      "$date": "2026-11-08T00:00:00.000Z"
+    },
+    "status": "Pending",
+    "items": [
+      {
+        "product_id": "P012",
+        "quantity": 4,
+        "unit_price": 165
+      }
+    ]
+  },
+  {
+    "order_id": "O030",
+    "customer_id": "C014",
+    "order_date": {
+      "$date": "2026-11-22T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P002",
+        "quantity": 1,
+        "unit_price": 280
+      }
+    ]
+  },
+  {
+    "order_id": "O031",
+    "customer_id": "C013",
+    "order_date": {
+      "$date": "2026-11-02T00:00:00.000Z"
+    },
+    "status": "Pending",
+    "items": [
+      {
+        "product_id": "P008",
+        "quantity": 1,
+        "unit_price": 95
+      },
+      {
+        "product_id": "P014",
+        "quantity": 1,
+        "unit_price": 80
+      }
+    ]
+  },
+  {
+    "order_id": "O032",
+    "customer_id": "C018",
+    "order_date": {
+      "$date": "2026-11-07T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P004",
+        "quantity": 2,
+        "unit_price": 125
+      }
+    ]
+  },
+  {
+    "order_id": "O033",
+    "customer_id": "C003",
+    "order_date": {
+      "$date": "2026-11-28T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P003",
+        "quantity": 4,
+        "unit_price": 150
+      },
+      {
+        "product_id": "P005",
+        "quantity": 2,
+        "unit_price": 50
+      }
+    ]
+  },
+  {
+    "order_id": "O034",
+    "customer_id": "C014",
+    "order_date": {
+      "$date": "2026-11-06T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P002",
+        "quantity": 1,
+        "unit_price": 280
+      },
+      {
+        "product_id": "P001",
+        "quantity": 1,
+        "unit_price": 350
+      },
+      {
+        "product_id": "P011",
+        "quantity": 2,
+        "unit_price": 120
+      }
+    ]
+  },
+  {
+    "order_id": "O035",
+    "customer_id": "C002",
+    "order_date": {
+      "$date": "2026-11-29T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P014",
+        "quantity": 4,
+        "unit_price": 80
+      }
+    ]
+  },
+  {
+    "order_id": "O036",
+    "customer_id": "C015",
+    "order_date": {
+      "$date": "2026-11-30T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P007",
+        "quantity": 3,
+        "unit_price": 45
+      }
+    ]
+  },
+  {
+    "order_id": "O037",
+    "customer_id": "C007",
+    "order_date": {
+      "$date": "2026-11-10T00:00:00.000Z"
+    },
+    "status": "Cancelled",
+    "items": [
+      {
+        "product_id": "P012",
+        "quantity": 4,
+        "unit_price": 165
+      },
+      {
+        "product_id": "P013",
+        "quantity": 2,
+        "unit_price": 60
+      },
+      {
+        "product_id": "P009",
+        "quantity": 2,
+        "unit_price": 110
+      }
+    ]
+  },
+  {
+    "order_id": "O038",
+    "customer_id": "C016",
+    "order_date": {
+      "$date": "2026-11-19T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P012",
+        "quantity": 3,
+        "unit_price": 165
+      },
+      {
+        "product_id": "P009",
+        "quantity": 1,
+        "unit_price": 110
+      },
+      {
+        "product_id": "P001",
+        "quantity": 1,
+        "unit_price": 350
+      }
+    ]
+  },
+  {
+    "order_id": "O039",
+    "customer_id": "C003",
+    "order_date": {
+      "$date": "2026-11-20T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P003",
+        "quantity": 1,
+        "unit_price": 150
+      },
+      {
+        "product_id": "P001",
+        "quantity": 2,
+        "unit_price": 350
+      },
+      {
+        "product_id": "P009",
+        "quantity": 1,
+        "unit_price": 110
+      }
+    ]
+  },
+  {
+    "order_id": "O040",
+    "customer_id": "C019",
+    "order_date": {
+      "$date": "2026-11-29T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P007",
+        "quantity": 1,
+        "unit_price": 45
+      }
+    ]
+  },
+  {
+    "order_id": "O041",
+    "customer_id": "C011",
+    "order_date": {
+      "$date": "2026-11-07T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P001",
+        "quantity": 4,
+        "unit_price": 350
+      },
+      {
+        "product_id": "P010",
+        "quantity": 3,
+        "unit_price": 220
+      },
+      {
+        "product_id": "P002",
+        "quantity": 3,
+        "unit_price": 280
+      }
+    ]
+  },
+  {
+    "order_id": "O042",
+    "customer_id": "C003",
+    "order_date": {
+      "$date": "2026-11-11T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P003",
+        "quantity": 3,
+        "unit_price": 150
+      },
+      {
+        "product_id": "P011",
+        "quantity": 4,
+        "unit_price": 120
+      }
+    ]
+  },
+  {
+    "order_id": "O043",
+    "customer_id": "C012",
+    "order_date": {
+      "$date": "2026-11-30T00:00:00.000Z"
+    },
+    "status": "Pending",
+    "items": [
+      {
+        "product_id": "P010",
+        "quantity": 2,
+        "unit_price": 220
+      },
+      {
+        "product_id": "P002",
+        "quantity": 3,
+        "unit_price": 280
+      },
+      {
+        "product_id": "P014",
+        "quantity": 2,
+        "unit_price": 80
+      }
+    ]
+  },
+  {
+    "order_id": "O044",
+    "customer_id": "C015",
+    "order_date": {
+      "$date": "2026-11-06T00:00:00.000Z"
+    },
+    "status": "Pending",
+    "items": [
+      {
+        "product_id": "P006",
+        "quantity": 3,
+        "unit_price": 180
+      }
+    ]
+  },
+  {
+    "order_id": "O045",
+    "customer_id": "C005",
+    "order_date": {
+      "$date": "2026-11-29T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P005",
+        "quantity": 1,
+        "unit_price": 50
+      },
+      {
+        "product_id": "P010",
+        "quantity": 3,
+        "unit_price": 220
+      },
+      {
+        "product_id": "P013",
+        "quantity": 1,
+        "unit_price": 60
+      }
+    ]
+  },
+  {
+    "order_id": "O046",
+    "customer_id": "C010",
+    "order_date": {
+      "$date": "2026-11-09T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P012",
+        "quantity": 2,
+        "unit_price": 165
+      }
+    ]
+  },
+  {
+    "order_id": "O047",
+    "customer_id": "C002",
+    "order_date": {
+      "$date": "2026-11-29T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P006",
+        "quantity": 3,
+        "unit_price": 180
+      },
+      {
+        "product_id": "P004",
+        "quantity": 4,
+        "unit_price": 125
+      },
+      {
+        "product_id": "P011",
+        "quantity": 3,
+        "unit_price": 120
+      }
+    ]
+  },
+  {
+    "order_id": "O048",
+    "customer_id": "C005",
+    "order_date": {
+      "$date": "2026-11-11T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P014",
+        "quantity": 1,
+        "unit_price": 80
+      },
+      {
+        "product_id": "P005",
+        "quantity": 1,
+        "unit_price": 50
+      }
+    ]
+  },
+  {
+    "order_id": "O049",
+    "customer_id": "C001",
+    "order_date": {
+      "$date": "2026-11-18T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P003",
+        "quantity": 4,
+        "unit_price": 150
+      },
+      {
+        "product_id": "P012",
+        "quantity": 4,
+        "unit_price": 165
+      }
+    ]
+  },
+  {
+    "order_id": "O050",
+    "customer_id": "C005",
+    "order_date": {
+      "$date": "2026-11-14T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P015",
+        "quantity": 1,
+        "unit_price": 40
+      },
+      {
+        "product_id": "P003",
+        "quantity": 3,
+        "unit_price": 150
+      },
+      {
+        "product_id": "P009",
+        "quantity": 2,
+        "unit_price": 110
+      }
+    ]
+  },
+  {
+    "order_id": "O051",
+    "customer_id": "C008",
+    "order_date": {
+      "$date": "2026-11-07T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P015",
+        "quantity": 1,
+        "unit_price": 40
+      },
+      {
+        "product_id": "P013",
+        "quantity": 3,
+        "unit_price": 60
+      }
+    ]
+  },
+  {
+    "order_id": "O052",
+    "customer_id": "C008",
+    "order_date": {
+      "$date": "2026-11-30T00:00:00.000Z"
+    },
+    "status": "Pending",
+    "items": [
+      {
+        "product_id": "P013",
+        "quantity": 4,
+        "unit_price": 60
+      },
+      {
+        "product_id": "P009",
+        "quantity": 2,
+        "unit_price": 110
+      }
+    ]
+  },
+  {
+    "order_id": "O053",
+    "customer_id": "C006",
+    "order_date": {
+      "$date": "2026-11-01T00:00:00.000Z"
+    },
+    "status": "Pending",
+    "items": [
+      {
+        "product_id": "P015",
+        "quantity": 4,
+        "unit_price": 40
+      }
+    ]
+  },
+  {
+    "order_id": "O054",
+    "customer_id": "C004",
+    "order_date": {
+      "$date": "2026-11-06T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P013",
+        "quantity": 2,
+        "unit_price": 60
+      },
+      {
+        "product_id": "P007",
+        "quantity": 3,
+        "unit_price": 45
+      }
+    ]
+  },
+  {
+    "order_id": "O055",
+    "customer_id": "C007",
+    "order_date": {
+      "$date": "2026-11-08T00:00:00.000Z"
+    },
+    "status": "Pending",
+    "items": [
+      {
+        "product_id": "P014",
+        "quantity": 4,
+        "unit_price": 80
+      }
+    ]
+  },
+  {
+    "order_id": "O056",
+    "customer_id": "C007",
+    "order_date": {
+      "$date": "2026-11-01T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P006",
+        "quantity": 2,
+        "unit_price": 180
+      },
+      {
+        "product_id": "P005",
+        "quantity": 2,
+        "unit_price": 50
+      }
+    ]
+  },
+  {
+    "order_id": "O057",
+    "customer_id": "C017",
+    "order_date": {
+      "$date": "2026-11-21T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P014",
+        "quantity": 3,
+        "unit_price": 80
+      },
+      {
+        "product_id": "P002",
+        "quantity": 3,
+        "unit_price": 280
+      }
+    ]
+  },
+  {
+    "order_id": "O058",
+    "customer_id": "C004",
+    "order_date": {
+      "$date": "2026-11-02T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P006",
+        "quantity": 3,
+        "unit_price": 180
+      },
+      {
+        "product_id": "P001",
+        "quantity": 2,
+        "unit_price": 350
+      },
+      {
+        "product_id": "P002",
+        "quantity": 3,
+        "unit_price": 280
+      }
+    ]
+  },
+  {
+    "order_id": "O059",
+    "customer_id": "C017",
+    "order_date": {
+      "$date": "2026-11-20T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P012",
+        "quantity": 3,
+        "unit_price": 165
+      },
+      {
+        "product_id": "P013",
+        "quantity": 4,
+        "unit_price": 60
+      }
+    ]
+  },
+  {
+    "order_id": "O060",
+    "customer_id": "C014",
+    "order_date": {
+      "$date": "2026-11-12T00:00:00.000Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "product_id": "P004",
+        "quantity": 4,
+        "unit_price": 125
+      },
+      {
+        "product_id": "P005",
+        "quantity": 1,
+        "unit_price": 50
+      },
+      {
+        "product_id": "P001",
+        "quantity": 2,
+        "unit_price": 350
+      }
+    ]
+  }
+]

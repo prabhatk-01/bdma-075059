@@ -1,0 +1,107 @@
+[
+  {
+    "product_id": "P001",
+    "name": "Rice 5 kg",
+    "category": "Grocery",
+    "price": 350,
+    "stock": 91
+  },
+  {
+    "product_id": "P002",
+    "name": "Wheat Flour 5 kg",
+    "category": "Grocery",
+    "price": 280,
+    "stock": 24
+  },
+  {
+    "product_id": "P003",
+    "name": "Cooking Oil 1 L",
+    "category": "Grocery",
+    "price": 150,
+    "stock": 13
+  },
+  {
+    "product_id": "P004",
+    "name": "Tea 250 g",
+    "category": "Grocery",
+    "price": 125,
+    "stock": 45
+  },
+  {
+    "product_id": "P005",
+    "name": "Sugar 1 kg",
+    "category": "Grocery",
+    "price": 50,
+    "stock": 41
+  },
+  {
+    "product_id": "P006",
+    "name": "Shampoo 200 ml",
+    "category": "Personal Care",
+    "price": 180,
+    "stock": 38
+  },
+  {
+    "product_id": "P007",
+    "name": "Soap 100 g",
+    "category": "Personal Care",
+    "price": 45,
+    "stock": 27
+  },
+  {
+    "product_id": "P008",
+    "name": "Toothpaste 150 g",
+    "category": "Personal Care",
+    "price": 95,
+    "stock": 23
+  },
+  {
+    "product_id": "P009",
+    "name": "Hand Wash 250 ml",
+    "category": "Personal Care",
+    "price": 110,
+    "stock": 96
+  },
+  {
+    "product_id": "P010",
+    "name": "Laundry Detergent 1 kg",
+    "category": "Household",
+    "price": 220,
+    "stock": 79
+  },
+  {
+    "product_id": "P011",
+    "name": "Dishwash Liquid 500 ml",
+    "category": "Household",
+    "price": 120,
+    "stock": 21
+  },
+  {
+    "product_id": "P012",
+    "name": "Floor Cleaner 1 L",
+    "category": "Household",
+    "price": 165,
+    "stock": 85
+  },
+  {
+    "product_id": "P013",
+    "name": "Notebook",
+    "category": "Stationery",
+    "price": 60,
+    "stock": 64
+  },
+  {
+    "product_id": "P014",
+    "name": "Pen Pack",
+    "category": "Stationery",
+    "price": 80,
+    "stock": 14
+  },
+  {
+    "product_id": "P015",
+    "name": "Pencil Pack",
+    "category": "Stationery",
+    "price": 40,
+    "stock": 13
+  }
+]
