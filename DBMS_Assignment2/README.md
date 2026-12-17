@@ -146,8 +146,95 @@ Delay means time past the promised delivery time. Actual delivery duration means
 - Each delivery partner ID appears once in the delivery dataset. Actual partner capacity, shifts and availability are not provided.
 - Distance and demand groups are analyst-defined. Findings are descriptive, not causal or statistically tested.
 
-## 10. Conclusion
+## 10. Individual Dashboard – Blinkit Delivery Performance Analysis
 
-The analysis identifies priority hours for further capacity review and shows that delivery distance alone does not explain delay rates or actual delivery duration in the dataset. The project demonstrates data validation, joins, conditional calculations, grouping and multi-stage aggregation pipelines in MongoDB.
+### Business Problem
 
-**Practical status:** 2 collections, 10,000 documents, 19 saved pipelines (10 validation and 9 business queries), and 24 planned practical screenshots.
+How can Blinkit improve delivery performance and reduce delivery delays?
+
+### Dashboard Objective
+
+The dashboard was created using MongoDB Atlas Charts to analyse delivery efficiency, identify delay patterns and support better operational planning.
+
+### Live Dashboard
+
+[Click here to view the Interactive Dashboard](https://charts.mongodb.com/charts-project-0-iawbqof/public/dashboards/eb51d9a3-b201-4575-8fe7-3cd7779491e6)
+
+### Dashboard Preview
+
+![Blinkit Operations Dashboard](Dashboard%20Screenshots/09_Final_Operations_Dashboard.png)
+
+### Key Performance Indicators
+
+| KPI | Value |
+|---|---:|
+| Total Orders | 5,000 |
+| On-Time Delivery Rate | 69.40% |
+| Delayed Delivery Rate | 30.60% |
+| Average Delay Among Delayed Orders | 14.49 minutes |
+
+### Dashboard Components
+
+- Total Orders
+- On-Time Delivery Rate
+- Delayed Delivery Rate
+- Average Delivery Delay
+- Delivery Status Distribution
+- Hour-wise Delivery Delay Rate
+- Reasons for Delivery Delays
+- Average Delay by Distance Group
+
+### Key Insights
+
+1. Out of 5,000 orders, 1,530 orders were delayed, representing 30.60% of total orders.
+2. Traffic was the recorded reason for all delayed deliveries in the dataset.
+3. Delivery delay rates peaked at approximately 36% during the 12:00 promised delivery hour.
+4. Average delivery delays were similar across distance groups, suggesting that distance alone does not explain delivery delays.
+
+### Business Recommendations
+
+- Review delivery partner availability during high-delay hours.
+- Test traffic-based route planning to reduce delays.
+- Monitor delivery performance regularly.
+- Investigate operational factors beyond delivery distance.
+
+### Dashboard Screenshots
+
+[View All Dashboard Screenshots](Dashboard%20Screenshots/)
+
+### Methodology Note
+
+The dashboard uses promised delivery hours for hourly delay analysis, while Assignment 2 capacity planning queries use order placement hours. Both analyses use stored UTC timestamps.
+
+### Connection with Group Project
+
+This individual dashboard represents the Delivery Operations department and contributes to the integrated Blinkit group project by providing insights into delivery efficiency and operational challenges.
+
+## 11. Conclusion
+
+The analysis of 5,000 orders shows that 69.40% of deliveries were completed on time, while 30.60% were delayed. The average delay among delayed orders was 14.49 minutes.
+
+The findings highlight the importance of delivery capacity planning, traffic management and efficient resource allocation. Delivery distance alone did not explain the variation in delivery performance.
+
+The interactive MongoDB Atlas dashboard helps management monitor delivery performance, identify high-delay hours and make informed operational decisions.
+
+This assignment demonstrates the practical application of MongoDB in data validation, aggregation, collection relationships, business analysis and dashboard development.
+
+## 12. Assignment Summary
+
+| Component | Details |
+|---|---|
+| Collections | 2 |
+| Total Documents | 10,000 |
+| Unique Orders | 5,000 |
+| Business Problems | 2 |
+| Validation Queries | 10 |
+| Business Queries | 9 |
+| Saved Aggregation Pipelines | 19 |
+| Practical Screenshots | 24 |
+| Dashboard Screenshots | 9 |
+| KPI Cards | 4 |
+| Analytical Charts | 4 |
+| Interactive Dashboard | 1 |
+| Project Report | Included |
+
