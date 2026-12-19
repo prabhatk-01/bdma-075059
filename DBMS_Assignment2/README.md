@@ -8,6 +8,8 @@
 - **Database:** `blinkit_delivery_assignment2`
 - **Platform:** MongoDB Atlas
 
+[View Assignment 2 Report (PDF)](075059_Prabhat%20Kumar%20Parashar_Assignment2_Report.pdf)
+
 ## 1. Project overview
 
 This project uses a Blinkit-themed academic dataset to study delivery capacity planning and distance-wise delivery performance. The aim is to validate the data, connect related collections, solve two business problems using MongoDB aggregation pipelines, and give recommendations based on the results.
