@@ -5,6 +5,8 @@
 **Database:** `retail_assignment1`  
 **Platform:** MongoDB Atlas (Data Explorer)
 
+[View Assignment 1 Report (PDF)](075059_Prabhat%20Kumar%20Parashar_Assignment1_Report.pdf)
+
 ## 1. Project overview
 
 This project uses MongoDB to manage the customers, products and orders of a small grocery and daily essentials store. The aim is to create a database, clean and validate its data, and use queries to answer basic business questions about inventory, customers and orders.
