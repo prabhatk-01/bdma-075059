@@ -22,7 +22,7 @@ This assignment focuses on creating a MongoDB database, cleaning and validating 
 ### Project Resources
 
 - [View Assignment 1](DBMS_Assignment_1/)
-- [Project Report (Word)](DBMS_Assignment_1/075059_Prabhat%20Kumar%20Parashar_Assignment1_Report.docx)
+- [Project Report (PDF)](DBMS_Assignment_1/075059_Prabhat%20Kumar%20Parashar_Assignment1_Report.pdf)
 - [MongoDB Queries](DBMS_Assignment_1/MongoDB_Queries/)
 - [Practical Screenshots](DBMS_Assignment_1/Screenshots/)
 - [Dataset](DBMS_Assignment_1/Dataset/)
@@ -77,7 +77,7 @@ The dashboard was developed using MongoDB Charts to analyse delivery efficiency,
 ### Project Resources
 
 - [View Assignment 2](DBMS_Assignment2/)
-- [Project Report (Word)](DBMS_Assignment2/075059_Prabhat%20Kumar%20Parashar_Assignment2_Report.docx)
+- [Project Report (PDF)](DBMS_Assignment2/075059_Prabhat%20Kumar%20Parashar_Assignment2_Report.pdf)
 - [MongoDB Queries](DBMS_Assignment2/MongoDB_Queries/)
 - [Practical Screenshots](DBMS_Assignment2/Screenshots/)
 - [Dataset](DBMS_Assignment2/Dataset/)
